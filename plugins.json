@@ -1,1 +1,27 @@
-
+{
+  "chat_calculator": {
+    "name": "Chat Calculator",
+    "version": "1.0.0",
+    "post_url": ""
+  },
+  "engineering_calculator": {
+    "name": "Engineering Calculator",
+    "version": "1.0.0",
+    "post_url": ""
+  },
+  "miss_buttons": {
+    "name": "Miss Buttons",
+    "version": "1.2.0",
+    "post_url": ""
+  },
+  "miss_phone": {
+    "name": "Miss Phone",
+    "version": "1.2.1",
+    "post_url": ""
+  },
+  "multi_account": {
+    "name": "Multi Account",
+    "version": "1.0.0",
+    "post_url": ""
+  }
+}
