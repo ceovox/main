@@ -1,7 +1,7 @@
 {
   "chat_calculator": {
     "name": "Chat Calculator",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "post_url": ""
   },
   "engineering_calculator": {
